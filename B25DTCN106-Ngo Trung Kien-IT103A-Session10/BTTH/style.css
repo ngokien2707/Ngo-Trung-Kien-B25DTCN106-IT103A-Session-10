@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: inherit;
+}
+header {
+    background-color: #1e1e1e ;
+    color: yellow;
+    font-size: 17.4px
+}
+#container {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+#container a {
+    text-decoration: none;
+    color: white;
+}
+.nav a {
+    margin: 0 15px;
+}

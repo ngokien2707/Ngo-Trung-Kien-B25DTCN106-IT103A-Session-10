@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+
+}
+.container {
+    width: 100vh;
+    display: flex;
+    
+    
+}
+#i1{
+    width: ;
+    height: 150px;
+    border-radius: 15px;
+}
+#i2 {
+    width: 20%;
+    height: 150px;
+    border-radius: 15px;
+}

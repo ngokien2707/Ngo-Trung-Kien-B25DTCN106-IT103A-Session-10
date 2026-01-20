@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f7f4ef;
+            color: #222;
+            line-height: 1.6;
+        }
+        header{
+            background-color: #111;
+            color: white;
+        }
+        .header-modau{
+            max-width: 1200px;
+            margin: auto;
+            padding: 10px 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        ul {
+          list-style: none;
+          display: flex;
+          gap:24px;
+        }
+        .nav a{
+           color:#fff;
+           text-decoration: none;
+           font-size: 15px;
+        }
+        .nav a:hover{
+            color:#f4c430;
+        }
+        .card {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 24px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 32px;
+            font-weight: 600;
+        }
+        .thunhat {
+            background-color: #fff;
+            border-radius: 16px;
+            max-width: 700px;
+            margin: auto;
+            box-shadow:  0 10px 30px rgba(0,0,0,0.1);
+        }
+        .thunhat img {
+            width: 100%;
+            display: block;
+        }
+        .thunhat p{
+            padding: 24px;
+            text-align: center;
+            opacity:0.8;
+        }
+        .hai{
+            color:#f4a300;
+        }
+        .hai:hover{
+            text-decoration: underline;
+        }
+        .noidung{
+            margin-top: 80px;
+        }
+        .noidung h3 {
+            text-align: center;
+        }
+        .noidung2{
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            transition: 0.3 ease;
+        }
+        footer{
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 18px;
+            margin-top: 80px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-modau">
+            <h1>Gourmet Insights</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Posts</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="card">
+        <div class="modau">
+            <h2>Bài Viết Nổi Bật</h2>
+        </div>
+        <div class="thunhat">
+            <img src="./ha.png" alt="">
+            <h3>Nghệ Thuật Plating Trong Fine Dining</h3>
+            <p class="mot">Khám phá cách các đầu bếp hàng đầu biến món ăn thành tác phẩm nghệ thuật,từ kỹ thuật cơ bản đến sáng tạo đỉnh cao.</p>
+            <p class="hai">Đọc thêm →</p>
+        </div>
+        <div class="noidung">
+            <h3>Các Bài Viết Khác</h3>
+            <div class="noidung2">
+             <div class="thuba">
+            <h4>Bí Quyết Chọn Nguyên Liệu Cao Cấp</h4>
+            <p>Từ Wagyu Nhật Bản đến hải sản tươi sống, học cách chọn nguyên liệu để tạo nên món ăn hoàn hảo</p>
+            </div>
+        <div class="thutu">
+            <h4>Xu Hướng Ẩm Thực 2025</h4>
+            <p>Những phong cách palting mới và nguyên liệu đang lên ngôi trong thế giới Fine Dining </p>
+        </div>
+        <div class="thunam">
+            <h4>Hành Trình Của Một Đầu Bếp Michelin</h4>
+            <p>Chia sẻ từ đầu bếp từng đạt sao Micgelin về đam mê và thử thách trong bếp.</p>
+        </div>
+        </div>
+        </div>
+        </div>
+        <footer class="ketthuc">
+            <p> &copy; 2025 Goumet Insights.All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

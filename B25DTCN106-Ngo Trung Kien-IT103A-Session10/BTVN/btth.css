@@ -1,0 +1,73 @@
+ * {
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f4ef;
+    color: #222;
+}
+header {
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+
+}
+header a {
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+}
+header h1 {
+    color: #d4af37;
+    font-size: 26px;
+}
+header a:hover {
+    color: #f4c430;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.noidung {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 24px;
+}
+
+.khaivi {
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+.khaivi img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.khaivi h2 {
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.khaivi p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+    margin-top: 40px;
+}
